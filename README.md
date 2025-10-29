@@ -1,0 +1,2 @@
+# Derivation_of_Volumetric_and_Superficial_Properties_for_a_Cylindro_Hemispherical_Composite_Structure
+Dimensional parameters for a composite solid—the radius r and height h—are obtained and converted to numeric types with decimal precision. Total volume is calculated as pi × r² × (4/3 × r + h) and surface area as 2 × pi × r × (2 × r + h), accurately modeling a cylinder with two hemispherical caps, and the results are displayed.
